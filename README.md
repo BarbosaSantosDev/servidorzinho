@@ -136,6 +136,10 @@ Testado com o Glances 5.0 (API 5). Na API 5, os endpoints que devolvem listas (`
 journalctl -f -o cat /usr/bin/gnome-shell | grep -iE "servidorzinho|JS ERROR"
 ```
 
+## Licença
+
+[GPL-2.0-or-later](LICENSE): você pode usar, estudar, modificar e redistribuir, desde que as versões modificadas continuem sob a GPL.
+
 ## Próximas ideias
 
 - Gráfico pequeno de histórico no menu

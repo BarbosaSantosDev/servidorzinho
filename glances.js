@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
 // Parsing and formatting for the Glances REST API (versions 5, 4 and 3).
 // This module has no GNOME imports, so it can be tested with plain Node.
 
