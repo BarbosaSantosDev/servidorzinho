@@ -1,0 +1,9 @@
+{
+  "uuid": "servidorzinho@barbosasantosdev",
+  "name": "Servidorzinho",
+  "description": "Um servidorzinho no painel que mostra se o seu homelab e as suas VPS estão de pé. Com o Glances, mostra temperatura, CPU, memória, rede, disco, containers e mais de cada máquina; sem ele, só faz ping.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.servidorzinho",
+  "url": "https://github.com/BarbosaSantosDev/servidorzinho",
+  "version": 1
+}

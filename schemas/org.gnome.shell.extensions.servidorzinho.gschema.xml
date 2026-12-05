@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.servidorzinho" path="/org/gnome/shell/extensions/servidorzinho/">
+    <key name="hosts" type="s">
+      <default>'[]'</default>
+      <summary>Máquinas monitoradas</summary>
+      <description>Lista em JSON: [{"name": "...", "address": "...", "glancesUrl": "..."}]</description>
+    </key>
+    <key name="interval" type="i">
+      <range min="10" max="3600"/>
+      <default>30</default>
+      <summary>Intervalo entre verificações (segundos)</summary>
+    </key>
+    <key name="cpu-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>85</default>
+      <summary>Limite de CPU (%)</summary>
+    </key>
+    <key name="ram-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Limite de RAM (%)</summary>
+    </key>
+    <key name="disk-threshold" type="i">
+      <range min="1" max="100"/>
+      <default>90</default>
+      <summary>Limite de disco (%)</summary>
+    </key>
+    <key name="temperature-threshold" type="i">
+      <range min="30" max="120"/>
+      <default>80</default>
+      <summary>Limite de temperatura (°C)</summary>
+    </key>
+    <key name="symbolic-icon" type="b">
+      <default>false</default>
+      <summary>Usar ícone monocromático</summary>
+    </key>
+    <key name="notifications" type="b">
+      <default>true</default>
+      <summary>Notificar quando o estado de uma máquina mudar</summary>
+    </key>
+  </schema>
+</schemalist>

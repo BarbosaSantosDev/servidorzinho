@@ -1,0 +1,45 @@
+.homelab-host-item {
+  spacing: 10px;
+  min-width: 280px;
+}
+
+.homelab-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 5px;
+  margin-right: 4px;
+}
+
+.homelab-dot-ok { background-color: #5dcaa5; }
+.homelab-dot-warn { background-color: #ef9f27; }
+.homelab-dot-down { background-color: #e24b4a; }
+.homelab-dot-unknown { background-color: #888780; }
+
+.homelab-host-name {
+  font-weight: bold;
+}
+
+.homelab-host-kind {
+  font-size: 0.85em;
+  color: #999999;
+}
+
+.homelab-host-detail {
+  font-size: 0.85em;
+  color: #aaaaaa;
+}
+
+.homelab-metric-item {
+  spacing: 12px;
+  min-width: 300px;
+}
+
+.homelab-metric-value {
+  font-feature-settings: "tnum";
+  color: #cccccc;
+}
+
+.homelab-footer {
+  font-size: 0.85em;
+  color: #999999;
+}
